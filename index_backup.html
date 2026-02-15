@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html class="light scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>The Butler Korea - Premium Remote Concierge</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FF5722",
+                        "primary-dark": "#E64A19",
+                        "background-light": "#ffffff",
+                        "background-dark": "#23140f",
+                        "surface-light": "#f8f6f5",
+                        "surface-dark": "#2e1a14",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"],
+                        "sans": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "1.5rem",
+                        "xl": "2rem",
+                        "2xl": "2.5rem",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        'soft': '0 8px 30px rgba(0,0,0,0.06)',
+                        'floating': '0 12px 40px rgba(0,0,0,0.15)',
+                    },
+                    animation: {
+                        'pulse-glow': 'pulse-glow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        'pulse-glow': {
+                            '0%, 100%': { opacity: '1', boxShadow: '0 0 0 0px rgba(255, 87, 34, 0.7)' },
+                            '50%': { opacity: '.9', boxShadow: '0 0 0 10px rgba(255, 87, 34, 0)' },
+                        }
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+
+        .text-shadow-sm {
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+        }
+
+        /* Hide Scrollbar */
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none !important;
+        }
+
+        .scrollbar-hide {
+            -ms-overflow-style: none !important;
+            scrollbar-width: none !important;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-[#181210] dark:text-[#f3e9e5] font-display min-h-screen relative overflow-x-hidden">
+    <header
+        class="sticky top-0 z-50 bg-white/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-black/5 dark:border-white/5">
+        <div class="max-w-md mx-auto px-4 py-3 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-[28px]">room_service</span>
+                <span class="font-extrabold text-xl tracking-tight text-gray-900 dark:text-white">The Butler <span
+                        class="text-primary">Korea</span></span>
+            </div>
+            <button aria-label="Open menu"
+                class="text-gray-900 dark:text-white p-2 rounded-full hover:bg-gray-100 dark:hover:bg-white/10 transition-colors">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="max-w-md mx-auto pb-24">
+        <section class="p-4 sm:p-6 pt-6">
+            <div
+                class="relative overflow-hidden rounded-[2rem] bg-[#23140f] aspect-[3/4] flex flex-col justify-end p-6 shadow-soft group">
+                <div class="absolute inset-0 z-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
+                    role="img" aria-label="Butler Korea Premium Concierge"
+                    style="background-image: url('img/herosection.png');">
+                </div>
+                <div class="absolute inset-0 z-10 bg-gradient-to-t from-black/95 via-black/50 to-black/20"></div>
+                <div class="relative z-20 flex flex-col gap-4 text-center items-center">
+                    <div
+                        class="bg-primary px-4 py-2 rounded-full border-2 border-white/20 shadow-lg shadow-primary/30 animate-pulse-glow mb-2">
+                        <span class="text-white text-xs font-bold uppercase tracking-wider flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+                            100% Remote Service
+                        </span>
+                    </div>
+
+                    <h1 class="text-white text-4xl font-black leading-[1.1] tracking-tight text-shadow-sm">
+                        Stop Fighting Korean Apps.<br><span class="text-primary">Just Enjoy Your Trip.</span>
+                    </h1>
+                    <p
+                        class="text-gray-200 text-sm font-medium leading-relaxed max-w-[280px] text-shadow-sm opacity-90">
+                        No Korean phone. No local ID. No language stress. We order, book, and handle everything <strong
+                            class="text-white">via WhatsApp.</strong>
+                    </p>
+
+                    <a href="https://tally.so/r/xXa9pv" target="_blank"
+                        class="mt-4 w-full max-w-[320px] bg-primary hover:bg-primary-dark text-white rounded-full h-14 flex items-center justify-center gap-3 shadow-lg shadow-primary/30 transition-all active:scale-95 hover:shadow-2xl hover:shadow-primary/40 cursor-pointer decoration-0">
+                        <span class="text-lg font-bold">Start Request</span>
+                        <img alt="WhatsApp" class="w-6 h-6 brightness-0 invert"
+                            src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" />
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="px-4 sm:px-6 py-10 sm:py-12 relative z-20">
+            <div class="flex items-center justify-between mb-8">
+                <h2 class="text-2xl font-bold tracking-tight dark:text-white">Our Services</h2>
+                <span class="text-xs font-bold text-primary uppercase tracking-wider">All-in-one</span>
+            </div>
+            <div class="flex flex-col gap-4">
+                <!-- Food Delivery Card -->
+                <div
+                    class="bg-white dark:bg-surface-dark rounded-[1.5rem] p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 group flex flex-row items-center gap-6 border border-gray-100 dark:border-white/5">
+                    <div
+                        class="w-14 h-14 rounded-full bg-orange-50 dark:bg-primary/10 flex items-center justify-center shrink-0 text-primary">
+                        <span class="material-symbols-outlined text-3xl">restaurant</span>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <h3 class="text-lg font-bold tracking-tight text-slate-900 dark:text-white mb-1">Food Delivery
+                        </h3>
+                        <p
+                            class="text-[14px] text-slate-500 dark:text-gray-400 font-medium leading-snug break-keep antialiased max-w-[280px]">
+                            Found a place on Google Maps? Share the link. We'll handle the order so you can <strong
+                                class="text-orange-600 dark:text-primary">experience Korea's legendary 1-hour
+                                delivery.</strong></p>
+                    </div>
+                    <a href="https://tally.so/r/xXa9pv" target="_blank" title="Start Order"
+                        class="w-10 h-10 rounded-full bg-gray-50 dark:bg-white/5 flex items-center justify-center text-gray-900 dark:text-white shrink-0 hover:bg-gray-100 dark:hover:bg-white/10 transition-colors cursor-pointer ml-auto group">
+                        <span class="material-symbols-outlined">arrow_forward</span>
+                    </a>
+                </div>
+
+                <!-- Table Reservations Card -->
+                <div
+                    class="bg-white dark:bg-surface-dark rounded-[1.5rem] p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 group flex flex-row items-center gap-6 border border-gray-100 dark:border-white/5">
+                    <div
+                        class="w-14 h-14 rounded-full bg-orange-50 dark:bg-primary/10 flex items-center justify-center shrink-0 text-primary">
+                        <span class="material-symbols-outlined text-3xl">event_seat</span>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <h3 class="text-lg font-bold tracking-tight text-slate-900 dark:text-white mb-1">Table
+                            Reservations</h3>
+                        <p
+                            class="text-[14px] text-slate-500 dark:text-gray-400 font-medium leading-snug break-keep antialiased max-w-[280px]">
+                            Can't find the spot on the app? Just share the <strong
+                                class="text-orange-600 dark:text-primary whitespace-nowrap">Google Maps link</strong>.
+                            We'll
+                            call and handle the reservation for you.</p>
+                    </div>
+                    <a href="https://tally.so/r/xXa9pv" target="_blank" title="Start Order"
+                        class="w-10 h-10 rounded-full bg-gray-50 dark:bg-white/5 flex items-center justify-center text-gray-900 dark:text-white shrink-0 hover:bg-gray-100 dark:hover:bg-white/10 transition-colors cursor-pointer ml-auto group">
+                        <span class="material-symbols-outlined">arrow_forward</span>
+                    </a>
+                </div>
+
+                <button id="toggle-services-btn"
+                    class="w-full py-3 flex items-center justify-center gap-2 text-sm font-bold text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors group">
+                    <span>See More Services</span>
+                    <span
+                        class="material-symbols-outlined transition-transform duration-300 group-hover:translate-y-0.5">expand_more</span>
+                </button>
+
+                <div id="extra-services"
+                    class="col-span-full grid grid-rows-[0fr] transition-[grid-template-rows] duration-500 ease-out">
+                    <div class="overflow-hidden flex flex-col gap-4">
+                        <!-- Remote Grocery -->
+                        <div
+                            class="relative rounded-[1.5rem] p-5 shadow-soft flex items-center gap-5 border border-white/20 overflow-hidden group">
+                            <div
+                                class="absolute inset-0 bg-white/70 dark:bg-surface-dark/60 backdrop-blur-xl backdrop-saturate-[1.8] z-0">
+                            </div>
+                            <div
+                                class="absolute inset-0 bg-gradient-to-br from-white/40 via-transparent to-transparent pointer-events-none z-0">
+                            </div>
+
+                            <div
+                                class="w-16 h-16 rounded-full bg-white/50 dark:bg-white/10 flex items-center justify-center shrink-0 text-gray-500 relative z-10 backdrop-blur-sm border border-white/20">
+                                <span class="material-symbols-outlined text-3xl">shopping_cart</span>
+                            </div>
+                            <div class="flex-1 relative z-10">
+                                <div class="flex items-center gap-2">
+                                    <h3 class="text-lg font-bold dark:text-white leading-tight opacity-90">Remote
+                                        Grocery</h3>
+                                    <span
+                                        class="text-[10px] font-bold bg-white/60 dark:bg-white/20 px-1.5 py-0.5 rounded text-gray-700 dark:text-gray-200 backdrop-blur-sm border border-white/10">Coming
+                                        Soon</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Pharmacy Assistance -->
+                        <div
+                            class="relative rounded-[1.5rem] p-5 shadow-soft flex items-center gap-5 border border-white/20 overflow-hidden group">
+                            <div
+                                class="absolute inset-0 bg-white/70 dark:bg-surface-dark/60 backdrop-blur-xl backdrop-saturate-[1.8] z-0">
+                            </div>
+                            <div
+                                class="absolute inset-0 bg-gradient-to-br from-white/40 via-transparent to-transparent pointer-events-none z-0">
+                            </div>
+
+                            <div
+                                class="w-16 h-16 rounded-full bg-white/50 dark:bg-white/10 flex items-center justify-center shrink-0 text-gray-500 relative z-10 backdrop-blur-sm border border-white/20">
+                                <span class="material-symbols-outlined text-3xl">medical_services</span>
+                            </div>
+                            <div class="flex-1 relative z-10">
+                                <div class="flex items-center gap-2">
+                                    <h3 class="text-lg font-bold dark:text-white leading-tight opacity-90">Pharmacy
+                                        Assistance
+                                    </h3>
+                                    <span
+                                        class="text-[10px] font-bold bg-white/60 dark:bg-white/20 px-1.5 py-0.5 rounded text-gray-700 dark:text-gray-200 backdrop-blur-sm border border-white/10">Coming
+                                        Soon</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Medical & Beauty -->
+                        <div
+                            class="relative rounded-[1.5rem] p-5 shadow-soft flex items-center gap-5 border border-white/20 overflow-hidden group">
+                            <div
+                                class="absolute inset-0 bg-white/70 dark:bg-surface-dark/60 backdrop-blur-xl backdrop-saturate-[1.8] z-0">
+                            </div>
+                            <div
+                                class="absolute inset-0 bg-gradient-to-br from-white/40 via-transparent to-transparent pointer-events-none z-0">
+                            </div>
+
+                            <div
+                                class="w-16 h-16 rounded-full bg-white/50 dark:bg-white/10 flex items-center justify-center shrink-0 text-gray-500 relative z-10 backdrop-blur-sm border border-white/20">
+                                <span class="material-symbols-outlined text-3xl">medical_services</span>
+                            </div>
+                            <div class="flex-1 relative z-10">
+                                <div class="flex items-center gap-2">
+                                    <h3 class="text-lg font-bold dark:text-white leading-tight opacity-90">Medical &
+                                        Beauty</h3>
+                                    <span
+                                        class="text-[10px] font-bold bg-white/60 dark:bg-white/20 px-1.5 py-0.5 rounded text-gray-700 dark:text-gray-200 backdrop-blur-sm border border-white/10">Coming
+                                        Soon</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- All-Inclusive Remote Butler -->
+                        <div
+                            class="relative rounded-[1.5rem] p-5 shadow-soft flex items-center gap-5 border border-white/20 overflow-hidden group">
+                            <div
+                                class="absolute inset-0 bg-white/70 dark:bg-surface-dark/60 backdrop-blur-xl backdrop-saturate-[1.8] z-0">
+                            </div>
+                            <div
+                                class="absolute inset-0 bg-gradient-to-br from-white/40 via-transparent to-transparent pointer-events-none z-0">
+                            </div>
+
+                            <div
+                                class="w-16 h-16 rounded-full bg-white/50 dark:bg-white/10 flex items-center justify-center shrink-0 text-gray-500 relative z-10 backdrop-blur-sm border border-white/20">
+                                <span class="material-symbols-outlined text-3xl">concierge</span>
+                            </div>
+                            <div class="flex-1 relative z-10">
+                                <div class="flex items-center gap-2">
+                                    <h3 class="text-lg font-bold dark:text-white leading-tight opacity-90">All-Inclusive
+                                        <span class="dark:text-white font-bold">Remote</span> Butler
+                                    </h3>
+                                    <span
+                                        class="text-[10px] font-bold bg-white/60 dark:bg-white/20 px-1.5 py-0.5 rounded text-gray-700 dark:text-gray-200 backdrop-blur-sm border border-white/10">Coming
+                                        Soon</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="pl-4 sm:pl-6 py-10 sm:py-12 relative z-20 overflow-hidden">
+            <h2 class="text-left text-2xl font-black mb-8 dark:text-white leading-tight tracking-tight pr-4">Experience
+                Korea <br /><span class="text-primary">Like a Local</span></h2>
+
+            <div id="experience-slider" <div id="experience-slider"
+                class="flex overflow-x-auto snap-x snap-mandatory scrollbar-hide gap-4 pb-4 pr-6">
+                <!-- Card 1: Late Night Cravings (New Image) -->
+                <div
+                    class="relative overflow-hidden rounded-[2rem] shadow-soft min-w-[85%] aspect-[4/5] max-h-[450px] snap-center group bg-gray-900 shrink-0">
+                    <div class="absolute inset-0 z-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
+                        style="background-image: url('img/cravingnights2.png');">
+                    </div>
+                    <div class="absolute inset-0 z-10 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+                    <div class="relative z-20 h-full flex flex-col justify-end p-6 text-left">
+                        <div
+                            class="bg-primary/90 w-fit px-3 py-1 rounded-full mb-3 backdrop-blur-sm shadow-md shadow-primary/20">
+                            <span class="text-white text-[10px] font-bold uppercase tracking-wider">K-Food Feast</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-2 leading-tight drop-shadow-md tracking-tight">Late
+                            Night Cravings?
+                        </h3>
+                        <p class="text-gray-100 text-sm font-medium leading-relaxed drop-shadow-sm opacity-90">Late
+                            night? Just tell us. We'll get it delivered.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2: The Multi-Shop Feast (Moved Here) -->
+                <div
+                    class="relative overflow-hidden rounded-[2rem] shadow-soft min-w-[85%] aspect-[4/5] max-h-[450px] snap-center group bg-gray-900 shrink-0">
+                    <div class="absolute inset-0 z-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
+                        style="background-image: url('img/foodset2.png');">
+                    </div>
+                    <div class="absolute inset-0 z-10 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+                    <div class="relative z-20 h-full flex flex-col justify-end p-6 text-left">
+                        <div
+                            class="bg-primary/90 w-fit px-3 py-1 rounded-full mb-3 backdrop-blur-sm shadow-md shadow-primary/20">
+                            <span class="text-white text-[10px] font-bold uppercase tracking-wider">Smart Butler</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-2 leading-tight drop-shadow-md tracking-tight">The
+                            Multi-Shop Feast</h3>
+                        <p class="text-gray-100 text-sm font-medium leading-relaxed drop-shadow-sm opacity-90">Chicken
+                            from here, Tteokbokki from there. Order from multiple places and get them in one single
+                            delivery.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Seen it on Socials? (New Image) -->
+                <div
+                    class="relative overflow-hidden rounded-[2rem] shadow-soft min-w-[85%] aspect-[4/5] max-h-[450px] snap-center group bg-gray-900 shrink-0">
+                    <div class="absolute inset-0 z-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
+                        style="background-image: url('img/seenonsocial3.jpg');">
+                    </div>
+                    <div class="absolute inset-0 z-10 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+                    <div class="relative z-20 h-full flex flex-col justify-end p-6 text-left">
+                        <div
+                            class="bg-primary/90 w-fit px-3 py-1 rounded-full mb-3 backdrop-blur-sm shadow-md shadow-primary/20">
+                            <span class="text-white text-[10px] font-bold uppercase tracking-wider">Hidden Gems</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-2 leading-tight drop-shadow-md tracking-tight">Seen
+                            it on Socials?</h3>
+                        <p class="text-gray-100 text-sm font-medium leading-relaxed drop-shadow-sm opacity-90">Found a
+                            viral spot on your feed but can't find it on global apps? We'll call and book it for you.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 4: Fully Booked? (Maintained) -->
+                <div
+                    class="relative overflow-hidden rounded-[2rem] shadow-soft min-w-[85%] aspect-[4/5] max-h-[450px] snap-center group bg-gray-900 shrink-0">
+                    <div class="absolute inset-0 z-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
+                        style="background-image: url('img/reserved.jpg');">
+                    </div>
+                    <div class="absolute inset-0 z-10 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+                    <div class="relative z-20 h-full flex flex-col justify-end p-6 text-left">
+                        <div
+                            class="bg-primary/90 w-fit px-3 py-1 rounded-full mb-3 backdrop-blur-sm shadow-md shadow-primary/20">
+                            <span class="text-white text-[10px] font-bold uppercase tracking-wider">VIP Access</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-2 leading-tight drop-shadow-md tracking-tight">Fully
+                            Booked?</h3>
+                        <p class="text-gray-100 text-sm font-medium leading-relaxed drop-shadow-sm opacity-90">Not for
+                            you. We handle the hardest reservations.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex justify-center gap-2 mt-4" id="slider-indicators">
+                <div class="w-1.5 h-1.5 rounded-full bg-primary transition-all duration-300 scale-110"></div>
+                <div class="w-1.5 h-1.5 rounded-full bg-gray-300 dark:bg-white/20 transition-all duration-300"></div>
+                <div class="w-1.5 h-1.5 rounded-full bg-gray-300 dark:bg-white/20 transition-all duration-300"></div>
+                <div class="w-1.5 h-1.5 rounded-full bg-gray-300 dark:bg-white/20 transition-all duration-300"></div>
+            </div>
+        </section>
+
+        <div class="max-w-md mx-auto px-4 sm:px-6">
+            <div class="h-px bg-gradient-to-r from-transparent via-gray-200 dark:via-white/10 to-transparent"></div>
+        </div>
+
+        <section
+            class="bg-surface-light dark:bg-surface-dark py-10 px-4 sm:px-6 my-8 rounded-[2.5rem] relative overflow-hidden">
+            <div
+                class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2">
+            </div>
+
+            <div class="text-center mb-10 relative z-10">
+                <span class="text-primary text-xs font-bold uppercase tracking-wider block mb-2">Simple Process</span>
+                <h2 class="text-2xl font-bold dark:text-white">How it Works</h2>
+            </div>
+
+            <div class="relative z-10">
+                <div class="absolute left-[27px] top-4 bottom-12 w-0.5 bg-gray-200 dark:bg-white/10"></div>
+
+                <div class="space-y-10 relative">
+                    <div class="flex items-start gap-6">
+                        <div
+                            class="w-14 h-14 rounded-full bg-white dark:bg-background-dark border-4 border-surface-light dark:border-surface-dark flex items-center justify-center text-primary shadow-sm shrink-0 font-bold text-xl relative z-10">
+                            1</div>
+                        <div class="pt-2">
+                            <h3 class="text-lg font-bold dark:text-white">Pick Service</h3>
+                            <p class="text-sm text-gray-500 dark:text-gray-400 mt-1 leading-snug">Choose what you need
+                                from our menu.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-6">
+                        <div
+                            class="w-14 h-14 rounded-full bg-white dark:bg-background-dark border-4 border-surface-light dark:border-surface-dark flex items-center justify-center text-primary shadow-sm shrink-0 font-bold text-xl relative z-10">
+                            2</div>
+                        <div class="pt-2">
+                            <h3 class="text-lg font-bold dark:text-white">Fill Request Form</h3>
+                            <p class="text-sm text-gray-500 dark:text-gray-400 mt-1 leading-snug">Tell us what you need
+                                via our simple Tally form. No Korean app needed.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-6">
+                        <div
+                            class="w-14 h-14 rounded-full bg-white dark:bg-background-dark border-4 border-surface-light dark:border-surface-dark flex items-center justify-center text-primary shadow-sm shrink-0 font-bold text-xl relative z-10">
+                            3</div>
+                        <div class="pt-2">
+                            <h3 class="text-lg font-bold dark:text-white flex items-center gap-2">We Chat & Pay</h3>
+                            <p class="text-sm text-gray-500 dark:text-gray-400 mt-2 leading-relaxed max-w-[260px]">
+                                We confirm details on WhatsApp and send a secure payment link.
+                            </p>
+
+                            <div class="flex items-center gap-3 mt-4">
+                                <div
+                                    class="h-10 px-5 flex items-center bg-white dark:bg-white/5 rounded-full border border-gray-200 dark:border-white/10 shadow-sm hover:shadow-md transition-shadow">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg"
+                                        alt="PayPal" class="h-5 w-auto" />
+                                </div>
+                                <div
+                                    class="h-10 px-5 flex items-center bg-white dark:bg-white/5 rounded-full border border-gray-200 dark:border-white/10 shadow-sm hover:shadow-md transition-shadow">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e8/Wise_Logo_512x124.svg"
+                                        alt="Wise" class="h-5 w-auto" />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="max-w-md mx-auto px-4 sm:px-6">
+            <div class="h-px bg-gradient-to-r from-transparent via-gray-200 dark:via-white/10 to-transparent"></div>
+        </div>
+
+        <section
+            class="max-w-[448px] mx-auto px-4 sm:px-6 py-16 relative z-20 font-sans text-center bg-white dark:bg-background-dark">
+            <!-- Line 1: You Flew 10 Hours... -->
+            <h2 class="text-[32px] font-bold text-[#181210] dark:text-white leading-[1.1] tracking-tight">
+                You Flew 10 Hours for <br />
+                <span class="text-[#FF5722] font-black">Korean Magic.</span>
+            </h2>
+
+            <!-- Line 2: Don't Let Apps Steal It. -->
+            <h2 class="text-[28px] font-extrabold text-[#FF5722] mb-8 leading-[1.1]">
+                Don't Let Apps Steal It.
+            </h2>
+
+            <!-- Line 3: Found a spot... -->
+            <p class="text-[16px] text-[#64748b] dark:text-gray-300 font-medium mb-2 leading-relaxed">
+                Found a spot on Google Maps?
+            </p>
+
+            <!-- Line 4: Drop the link... -->
+            <p class="text-[16px] text-[#64748b] dark:text-gray-300 font-medium mb-6 leading-relaxed">
+                Drop the link. Done in <span class="text-[20px] text-[#FF5722] font-bold">30 seconds.</span>
+            </p>
+
+            <!-- Line 5: Reclaim your Korea. -->
+            <p class="text-[16px] text-[#64748b] dark:text-gray-300 font-medium mb-1 mt-6 leading-relaxed">
+                Reclaim your Korea.
+            </p>
+
+            <!-- Line 6: Memories wait... -->
+            <p class="text-[18px] text-[#181210] dark:text-white font-bold leading-relaxed">
+                Memories wait—start now.
+            </p>
+        </section>
+
+
+        <!-- Trust Signals (Stats + Badges Combined) -->
+        <section
+            class="px-4 sm:px-6 py-12 bg-gradient-to-b from-white to-gray-50 dark:from-background-dark dark:to-surface-dark">
+            <div class="max-w-md mx-auto">
+                <!-- Stats Bar -->
+                <div class="flex justify-around text-center mb-12 pb-8 border-b border-gray-200 dark:border-white/10">
+                    <div class="flex-1">
+                        <div class="text-4xl font-black text-primary tracking-tight">500+</div>
+                        <div class="text-xs text-gray-500 dark:text-gray-400 font-medium mt-2">Happy Travelers</div>
+                    </div>
+                    <div class="flex-1 border-l border-r border-gray-200 dark:border-white/10">
+                        <div class="text-4xl font-black text-primary tracking-tight">&lt;3min</div>
+                        <div class="text-xs text-gray-500 dark:text-gray-400 font-medium mt-2">Avg Response</div>
+                    </div>
+                    <div class="flex-1">
+                        <div class="text-4xl font-black text-primary tracking-tight">4.9★</div>
+                        <div class="text-xs text-gray-500 dark:text-gray-400 font-medium mt-2">Rating</div>
+                    </div>
+                </div>
+
+                <!-- Trust Badge Cards -->
+                <div class="bg-[#1A1A1A] rounded-[32px] p-8 shadow-floating">
+                    <div class="grid grid-cols-2 gap-5">
+                        <!-- Card 1: User -->
+                        <div
+                            class="flex flex-col items-start p-6 bg-white/5 rounded-[20px] border border-white/10 hover:bg-white/10 hover:-translate-y-[2px] hover:shadow-[0_0_20px_rgba(255,87,34,0.2)] transition-all duration-300 min-h-[160px]">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                                stroke-linejoin="round" class="text-[#FF5722] mb-4">
+                                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                                <circle cx="12" cy="7" r="4" />
+                            </svg>
+                            <h3 class="text-white font-bold text-[16px] mb-2 leading-[1.3] font-sans">100% Human Butler
+                            </h3>
+                            <p class="text-[13px] text-white/70 font-medium leading-[1.5] font-sans">Real local experts
+                                handle your requests.</p>
+                        </div>
+
+                        <!-- Card 2: Zap -->
+                        <div
+                            class="flex flex-col items-start p-6 bg-white/5 rounded-[20px] border border-white/10 hover:bg-white/10 hover:-translate-y-[2px] hover:shadow-[0_0_20px_rgba(255,87,34,0.2)] transition-all duration-300 min-h-[160px]">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                                stroke-linejoin="round" class="text-[#FF5722] mb-4">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                            </svg>
+                            <h3 class="text-white font-bold text-[16px] mb-2 leading-[1.3] font-sans">Response &lt; 3
+                                Mins</h3>
+                            <p class="text-[13px] text-white/70 font-medium leading-[1.5] font-sans">We are on standby
+                                to solve your problems in real-time.</p>
+                        </div>
+
+                        <!-- Card 3: Clock -->
+                        <div
+                            class="flex flex-col items-start p-6 bg-white/5 rounded-[20px] border border-white/10 hover:bg-white/10 hover:-translate-y-[2px] hover:shadow-[0_0_20px_rgba(255,87,34,0.2)] transition-all duration-300 min-h-[160px]">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                                stroke-linejoin="round" class="text-[#FF5722] mb-4">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="12 6 12 12 16 14" />
+                            </svg>
+                            <h3 class="text-white font-bold text-[16px] mb-2 leading-[1.3] font-sans">Available</h3>
+                            <p class="text-[18px] font-bold text-white leading-tight font-sans">10AM - 1AM</p>
+                            <p class="text-[11px] text-white/50 mt-1 leading-snug font-sans">KST (Seoul Time)</p>
+                        </div>
+
+                        <!-- Card 4: MapPin -->
+                        <div
+                            class="flex flex-col items-start p-6 bg-white/5 rounded-[20px] border border-white/10 hover:bg-white/10 hover:-translate-y-[2px] hover:shadow-[0_0_20px_rgba(255,87,34,0.2)] transition-all duration-300 min-h-[160px]">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                                stroke-linejoin="round" class="text-[#FF5722] mb-4">
+                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                            <h3 class="text-white font-bold text-[16px] mb-2 leading-[1.3] font-sans">Nationwide Service
+                            </h3>
+                            <p class="text-[13px] text-white/70 font-medium leading-[1.5] font-sans">Available across
+                                Korea.<br><span class="text-[11px] text-white/50 leading-tight block mt-1">*Limited in
+                                    some remote areas.</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="max-w-md mx-auto px-4 sm:px-6 mb-8">
+            <div class="h-px bg-gradient-to-r from-transparent via-gray-200 dark:via-white/10 to-transparent"></div>
+        </div>
+
+        <section class="px-4 sm:px-6 py-10 sm:py-12 mb-12 overflow-hidden">
+            <h2 class="text-center text-2xl font-bold mb-8 dark:text-white tracking-tight">Trusted by Early Members</h2>
+
+            <div id="testimonial-slider"
+                class="flex overflow-x-auto snap-x snap-mandatory scrollbar-hide gap-4 pb-4 px-4 cursor-grab">
+                <div
+                    class="bg-surface-light dark:bg-surface-dark rounded-[2rem] p-6 shadow-floating hover:shadow-[0_20px_50px_rgba(0,0,0,0.15)] transition-shadow duration-300 min-w-[300px] w-[85%] snap-center shrink-0 border border-gray-100 dark:border-white/5 flex flex-col justify-between select-none">
+                    <div class="mb-4">
+                        <div class="flex gap-1 mb-3 text-orange-400">
+                            <span class="material-symbols-outlined text-sm">star</span>
+                            <span class="material-symbols-outlined text-sm">star</span>
+                            <span class="material-symbols-outlined text-sm">star</span>
+                            <span class="material-symbols-outlined text-sm">star</span>
+                            <span class="material-symbols-outlined text-sm">star</span>
+                        </div>
+                        <p
+                            class="text-[15px] font-medium text-gray-700 dark:text-gray-300 italic leading-relaxed whitespace-pre-line">
+                            "Honestly, skip the Korean apps. I spent an hour trying to verify my phone number before I
+                            found this. Texted The Butler, and had Kyochon in 40 mins. Way easier and stress-free."</p>
+                    </div>
+                    <div class="flex items-center gap-3 mt-2">
+                        <div class="w-10 h-10 rounded-full bg-gray-200 bg-cover bg-center shadow-inner"
+                            style="background-image: url('https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1888&auto=format&fit=crop');">
+                        </div>
+                        <div class="text-left">
+                            <div class="text-sm font-bold text-gray-900 dark:text-white">Jessica L.</div>
+                            <div class="text-xs text-gray-500 dark:text-gray-400">from USA</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-surface-light dark:bg-surface-dark rounded-[2rem] p-6 shadow-floating hover:shadow-[0_20px_50px_rgba(0,0,0,0.15)] transition-shadow duration-300 min-w-[300px] w-[85%] snap-center shrink-0 border border-gray-100 dark:border-white/5 flex flex-col justify-between select-none">
+                    <div class="mb-4">
+                        <div class="flex gap-1 mb-3 text-orange-400">
+                            <span class="material-symbols-outlined text-sm">star</span>
+                            <span class="material-symbols-outlined text-sm">star</span>
+                            <span class="material-symbols-outlined text-sm">star</span>
+                            <span class="material-symbols-outlined text-sm">star</span>
+                            <span class="material-symbols-outlined text-sm">star</span>
+                        </div>
+                        <p class="text-[15px] font-medium text-gray-700 dark:text-gray-300 italic leading-relaxed">
+                            "Found this viral pork belly spot on TikTok but couldn't book because Naver blocked me
+                            without a Korean phone number. CatchTable didn't list it either. The Butler team handled the
+                            call and deposit for us. Finally got to try the place I really wanted to visit, completely
+                            stress-free"</p>
+                    </div>
+                    <div class="flex items-center gap-3 mt-2">
+                        <div class="w-10 h-10 rounded-full bg-gray-200 bg-cover bg-center shadow-inner"
+                            style="background-image: url('https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=1961&auto=format&fit=crop');">
+                        </div>
+                        <div class="text-left">
+                            <div class="text-sm font-bold text-gray-900 dark:text-white">Sophie D.</div>
+                            <div class="text-xs text-gray-500 dark:text-gray-400">from UK</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-surface-light dark:bg-surface-dark rounded-[2rem] p-6 shadow-floating hover:shadow-[0_20px_50px_rgba(0,0,0,0.15)] transition-shadow duration-300 min-w-[300px] w-[85%] snap-center shrink-0 border border-gray-100 dark:border-white/5 flex flex-col justify-between select-none">
+                    <div class="mb-4">
+                        <div class="flex gap-1 mb-3 text-orange-400">
+                            <span class="material-symbols-outlined text-sm">star</span>
+                            <span class="material-symbols-outlined text-sm">star</span>
+                            <span class="material-symbols-outlined text-sm">star</span>
+                            <span class="material-symbols-outlined text-sm">star</span>
+                            <span class="material-symbols-outlined text-sm">star</span>
+                        </div>
+                        <p class="text-[15px] font-medium text-gray-700 dark:text-gray-300 italic leading-relaxed">
+                            "Simple as. No dodgy sign-ups. Needed hangover soup at our Airbnb but couldnt read the
+                            Korean apps. Sent a text, paid via Wise, sorted. Like having a local mate who actually
+                            replies."</p>
+                    </div>
+                    <div class="flex items-center gap-3 mt-2">
+                        <div class="w-10 h-10 rounded-full bg-gray-200 bg-cover bg-center shadow-inner"
+                            style="background-image: url('https://images.unsplash.com/photo-1599566150163-29194dcaad36?q=80&w=1887&auto=format&fit=crop');">
+                        </div>
+                        <div class="text-left">
+                            <div class="text-sm font-bold text-gray-900 dark:text-white">Mark T.</div>
+                            <div class="text-xs text-gray-500 dark:text-gray-400">from Australia</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex justify-center gap-2 mt-4" id="testimonial-indicators">
+                <div class="w-1.5 h-1.5 rounded-full bg-primary transition-all duration-300 scale-110"></div>
+                <div class="w-1.5 h-1.5 rounded-full bg-gray-300 dark:bg-white/20 transition-all duration-300"></div>
+                <div class="w-1.5 h-1.5 rounded-full bg-gray-300 dark:bg-white/20 transition-all duration-300"></div>
+            </div>
+        </section>
+
+        <section id="pricing" class="px-4 sm:px-6 py-12 relative z-20">
+            <div class="text-center mb-8">
+                <span class="text-primary text-xs font-bold uppercase tracking-wider block mb-2">Cheaper Than a Latte
+                    ☕</span>
+                <h2 class="text-3xl font-black dark:text-white mb-3">Skip the Hassle.</h2>
+                <p class="text-gray-500 dark:text-gray-400 text-sm max-w-[280px] mx-auto font-medium leading-relaxed">
+                    Everything involves a hassle in a foreign language. We fix it for just $6.90. Cheaper than a ruined
+                    plan!
+                </p>
+            </div>
+
+            <div
+                class="relative bg-white dark:bg-surface-dark rounded-[2.5rem] p-8 shadow-floating border border-gray-100 dark:border-white/5 overflow-hidden">
+                <div
+                    class="absolute top-0 right-0 bg-primary text-white text-[10px] font-bold uppercase tracking-wider py-1.5 px-4 rounded-bl-2xl">
+                    Flat Rate
+                </div>
+                <div class="text-center mb-8 pt-2">
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Any Request</h3>
+                    <div class="flex items-start justify-center gap-1">
+                        <span class="text-gray-500 dark:text-gray-400 text-2xl font-medium mt-1">$</span>
+                        <span class="text-5xl font-black text-primary tracking-tighter">6.90</span>
+                        <span class="text-gray-500 dark:text-gray-400 text-sm font-medium self-end mb-2">/req</span>
+                    </div>
+                    <p class="text-xs text-gray-500 dark:text-gray-400 font-bold mt-2">
+                        + Actual item cost (if applicable)
+                    </p>
+                </div>
+
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-start gap-3">
+                        <div
+                            class="w-6 h-6 rounded-full bg-green-100 dark:bg-green-500/20 text-green-600 dark:text-green-400 flex items-center justify-center shrink-0 mt-0.5">
+                            <span class="material-symbols-outlined text-[16px]">check</span>
+                        </div>
+                        <p class="text-sm text-gray-700 dark:text-gray-300 leading-snug font-medium">
+                            <strong class="text-gray-900 dark:text-white block">Food Delivery Concierge</strong>
+                            Order from any local spot. We handle all translation.
+                        </p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <div
+                            class="w-6 h-6 rounded-full bg-green-100 dark:bg-green-500/20 text-green-600 dark:text-green-400 flex items-center justify-center shrink-0 mt-0.5">
+                            <span class="material-symbols-outlined text-[16px]">check</span>
+                        </div>
+                        <p class="text-sm text-gray-700 dark:text-gray-300 leading-snug font-medium">
+                            <strong class="text-gray-900 dark:text-white block">Table Reservations</strong>
+                            Skip CatchTable. We call and book hot spots for you.
+                        </p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <div
+                            class="w-6 h-6 rounded-full bg-green-100 dark:bg-green-500/20 text-green-600 dark:text-green-400 flex items-center justify-center shrink-0 mt-0.5">
+                            <span class="material-symbols-outlined text-[16px]">check</span>
+                        </div>
+                        <p class="text-sm text-gray-700 dark:text-gray-300 leading-snug font-medium">
+                            <strong class="text-gray-900 dark:text-white block">Stress-Free Guarantee</strong>
+                            Driver lost? We fight the battles in Korean for you.
+                        </p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <div class="max-w-md mx-auto px-4 sm:px-6 mb-12">
+            <div class="h-px bg-gradient-to-r from-transparent via-gray-200 dark:via-white/10 to-transparent"></div>
+        </div>
+
+        <section id="chat-now" class="px-4 sm:px-6 pb-10">
+            <div class="bg-black dark:bg-white dark:text-black text-white rounded-[2rem] p-8 text-center shadow-soft">
+                <h2 class="text-2xl font-bold mb-2">Ready to experience the best<br /><span
+                        class="text-primary">Remote</span> service in Korea?</h2>
+                <p class="text-gray-400 dark:text-gray-600 mb-4 text-sm">Your personal butler is one click away.</p>
+                <p class="text-xs text-primary font-bold mb-6">
+                    🔥 3 travelers used our service in the last hour
+                </p>
+                <a href="https://tally.so/r/xXa9pv" target="_blank"
+                    class="w-full bg-primary hover:bg-primary-dark text-white rounded-full h-12 font-bold text-base transition-colors shadow-lg shadow-primary/40 flex items-center justify-center cursor-pointer decoration-0 active:scale-95 active:shadow-inner">
+                    Chat Now
+                </a>
+            </div>
+        </section>
+
+        <section class="max-w-md mx-auto px-4 mb-16 relative z-20">
+            <button id="faq-toggle-btn"
+                class="w-full flex items-center justify-between px-6 py-4 mb-6 bg-[#2A2A2A] rounded-2xl border border-white/5 hover:border-[#FF5722]/50 hover:bg-[#333333] transition-all duration-300 shadow-lg group">
+                <h2 class="text-lg font-bold text-white group-hover:text-[#FF5722] transition-colors">Frequently Asked
+                    Questions</h2>
+                <span id="faq-arrow"
+                    class="material-symbols-outlined text-gray-400 group-hover:text-[#FF5722] transition-colors duration-300">expand_more</span>
+            </button>
+
+            <div id="faq-container" class="grid grid-rows-[0fr] transition-[grid-template-rows] duration-500 ease-out">
+                <div class="overflow-hidden">
+                    <div class="bg-[#1A1A1A] rounded-2xl border border-white/5 p-6 space-y-8">
+                        <!-- Q1 -->
+                        <div class="flex flex-col gap-2">
+                            <div class="flex items-start gap-3">
+                                <span class="text-[#FF5722] font-bold text-lg shrink-0 mt-0.5">Q.</span>
+                                <h3 class="text-white font-bold text-[15px] leading-snug pt-0.5">No Korean phone number
+                                    or ID?
+                                </h3>
+                            </div>
+                            <p class="pl-8 text-sm text-gray-400 font-medium leading-relaxed">
+                                No problem! We handle all local verifications. You only need WhatsApp to get anything
+                                delivered.
+                            </p>
+                        </div>
+
+                        <!-- Q2 -->
+                        <div class="flex flex-col gap-2">
+                            <div class="flex items-start gap-3">
+                                <span class="text-[#FF5722] font-bold text-lg shrink-0 mt-0.5">Q.</span>
+                                <h3 class="text-white font-bold text-[15px] leading-snug pt-0.5">Can I use my
+                                    international
+                                    cards?</h3>
+                            </div>
+                            <p class="pl-8 text-sm text-gray-400 font-medium leading-relaxed">
+                                Yes! We accept PayPal and Wise, so you don't have to worry about local payment errors.
+                            </p>
+                        </div>
+
+                        <!-- Q3 -->
+                        <div class="flex flex-col gap-2">
+                            <div class="flex items-start gap-3">
+                                <span class="text-[#FF5722] font-bold text-lg shrink-0 mt-0.5">Q.</span>
+                                <h3 class="text-white font-bold text-[15px] leading-snug pt-0.5">How do I know if the
+                                    shop
+                                    delivers to my place?</h3>
+                            </div>
+                            <p class="pl-8 text-sm text-gray-400 font-medium leading-relaxed">
+                                We check it for you first! Just send us the Google Maps URL of the shop. We confirm
+                                delivery
+                                availability before you pay.
+                            </p>
+                        </div>
+
+                        <!-- Q4 -->
+                        <div class="flex flex-col gap-2">
+                            <div class="flex items-start gap-3">
+                                <span class="text-[#FF5722] font-bold text-lg shrink-0 mt-0.5">Q.</span>
+                                <h3 class="text-white font-bold text-[15px] leading-snug pt-0.5">What if my stay is too
+                                    far from
+                                    the shop?</h3>
+                            </div>
+                            <p class="pl-8 text-sm text-gray-400 font-medium leading-relaxed">
+                                We deliver nationwide, but some shops have distance limits. We verify the distance
+                                upfront to
+                                ensure
+                                guaranteed delivery.
+                            </p>
+                        </div>
+
+                        <!-- Q5 -->
+                        <div class="flex flex-col gap-2">
+                            <div class="flex items-start gap-3">
+                                <span class="text-[#FF5722] font-bold text-lg shrink-0 mt-0.5">Q.</span>
+                                <h3 class="text-white font-bold text-[15px] leading-snug pt-0.5">Is there a deposit for
+                                    restaurant reservations?</h3>
+                            </div>
+                            <p class="pl-8 text-sm text-gray-400 font-medium leading-relaxed">
+                                Most Korean restaurants don't, but some popular places might. We’ll check this and
+                                include it in
+                                your invoice if necessary.
+                            </p>
+                        </div>
+
+                        <!-- Q6 -->
+                        <div class="flex flex-col gap-2">
+                            <div class="flex items-start gap-3">
+                                <span class="text-[#FF5722] font-bold text-lg shrink-0 mt-0.5">Q.</span>
+                                <h3 class="text-white font-bold text-[15px] leading-snug pt-0.5">Where do I pick up my
+                                    food?
+                                    (Hotel/Airbnb)</h3>
+                            </div>
+                            <p class="pl-8 text-sm text-gray-400 font-medium leading-relaxed">
+                                If your hotel has a security policy preventing room-to-room access, couriers will leave
+                                your
+                                food at
+                                the Main Lobby.
+                            </p>
+                        </div>
+
+                        <!-- Q7 -->
+                        <div class="flex flex-col gap-2">
+                            <div class="flex items-start gap-3">
+                                <span class="text-[#FF5722] font-bold text-lg shrink-0 mt-0.5">Q.</span>
+                                <h3 class="text-white font-bold text-[15px] leading-snug pt-0.5">Can I get a receipt?
+                                </h3>
+                            </div>
+                            <p class="pl-8 text-sm text-gray-400 font-medium leading-relaxed">
+                                Yes! Upon request, we can provide a digital screenshot or invoice of your payment and
+                                order
+                                details
+                                for your records.
+                            </p>
+                        </div>
+
+                        <!-- Q8 -->
+                        <div class="flex flex-col gap-2">
+                            <div class="flex items-start gap-3">
+                                <span class="text-[#FF5722] font-bold text-lg shrink-0 mt-0.5">Q.</span>
+                                <h3 class="text-white font-bold text-[15px] leading-snug pt-0.5">What is your refund
+                                    policy?
+                                </h3>
+                            </div>
+                            <p class="pl-8 text-sm text-gray-400 font-medium leading-relaxed">
+                                Once cooking starts, refunds are not possible. However, if there are delivery issues,
+                                your
+                                butler
+                                will resolve them with the shop directly. <span class="opacity-75">(Note: Third-party
+                                    processing
+                                    fees are non-refundable).</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="text-center py-8 text-gray-400 text-xs mt-8 border-t border-gray-100 dark:border-white/5">
+            <p>© 2026 The Butler Korea. All rights reserved.</p>
+        </footer>
+    </main>
+
+    <div class="fixed bottom-8 right-4 z-[100]">
+        <a href="https://tally.so/r/xXa9pv" target="_blank"
+            class="w-16 h-16 rounded-full bg-[#25D366] text-white shadow-floating flex items-center justify-center hover:scale-110 transition-transform cursor-pointer group hover:shadow-xl hover:shadow-green-500/20 active:scale-95 duration-300">
+            <img alt="Chat on WhatsApp" class="w-8 h-8 brightness-0 invert group-hover:animate-pulse"
+                src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" />
+        </a>
+    </div>
+
+    <script>
+        // Toggle Services Logic
+        const toggleBtn = document.getElementById('toggle-services-btn');
+        const extraServices = document.getElementById('extra-services');
+        const btnText = toggleBtn.querySelector('span');
+        const btnIcon = toggleBtn.querySelector('.material-symbols-outlined');
+        let isExpanded = false;
+
+        toggleBtn.addEventListener('click', () => {
+            isExpanded = !isExpanded;
+
+            if (isExpanded) {
+                extraServices.classList.remove('grid-rows-[0fr]');
+                extraServices.classList.add('grid-rows-[1fr]');
+                btnText.textContent = 'Show Less';
+                btnIcon.style.transform = 'rotate(180deg)';
+            } else {
+                extraServices.classList.remove('grid-rows-[1fr]');
+                extraServices.classList.add('grid-rows-[0fr]');
+                btnText.textContent = 'See More Services';
+                btnIcon.style.transform = 'rotate(0deg)';
+            }
+        });
+
+        // Optimized Slider Logic
+        function initSlider(sliderId, indicatorId) {
+            const slider = document.getElementById(sliderId);
+            if (!slider) return;
+
+            const indicators = indicatorId ? document.querySelectorAll(`#${indicatorId} div`) : [];
+
+            // 1. Indicator Update
+            if (indicators.length) {
+                slider.addEventListener('scroll', () => {
+                    const scrollLeft = slider.scrollLeft;
+                    const cardWidth = slider.firstElementChild.offsetWidth + 16; // width + gap
+                    const index = Math.round(scrollLeft / cardWidth);
+
+                    indicators.forEach((dot, i) => {
+                        if (i === index) {
+                            dot.classList.remove('bg-gray-300', 'dark:bg-white/20');
+                            dot.classList.add('bg-primary', 'scale-110');
+                        } else {
+                            dot.classList.add('bg-gray-300', 'dark:bg-white/20');
+                            dot.classList.remove('bg-primary', 'scale-110');
+                        }
+                    });
+                });
+            }
+
+            // 2. Mouse Drag Logic
+            let isDown = false;
+            let startX;
+            let scrollLeft;
+
+            slider.addEventListener('mousedown', (e) => {
+                isDown = true;
+                slider.classList.add('cursor-grabbing');
+                slider.classList.remove('snap-x', 'snap-mandatory');
+                startX = e.pageX - slider.offsetLeft;
+                scrollLeft = slider.scrollLeft;
+            });
+
+            const stopDragging = () => {
+                isDown = false;
+                slider.classList.remove('cursor-grabbing');
+                slider.classList.add('snap-x', 'snap-mandatory');
+            };
+
+            slider.addEventListener('mouseleave', stopDragging);
+            slider.addEventListener('mouseup', stopDragging);
+
+            slider.addEventListener('mousemove', (e) => {
+                if (!isDown) return;
+                e.preventDefault();
+                const x = e.pageX - slider.offsetLeft;
+                const walk = (x - startX) * 2;
+                slider.scrollLeft = scrollLeft - walk;
+            });
+        }
+
+        // Run Sliders
+        initSlider('experience-slider', 'slider-indicators');
+        initSlider('testimonial-slider', 'testimonial-indicators');
+
+        // FAQ Toggle Logic
+        const faqBtn = document.getElementById('faq-toggle-btn');
+        const faqContainer = document.getElementById('faq-container');
+        const faqArrow = document.getElementById('faq-arrow');
+        let isFaqExpanded = false;
+
+        if (faqBtn && faqContainer && faqArrow) {
+            faqBtn.addEventListener('click', () => {
+                isFaqExpanded = !isFaqExpanded;
+                if (isFaqExpanded) {
+                    faqContainer.classList.remove('grid-rows-[0fr]');
+                    faqContainer.classList.add('grid-rows-[1fr]');
+                    faqArrow.classList.add('rotate-180');
+                } else {
+                    faqContainer.classList.remove('grid-rows-[1fr]');
+                    faqContainer.classList.add('grid-rows-[0fr]');
+                    faqArrow.classList.remove('rotate-180');
+                }
+            });
+        }
+
+        // Fade-in on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(20px)';
+            section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(section);
+        });
+    </script>
+</body>
+
+</html>
